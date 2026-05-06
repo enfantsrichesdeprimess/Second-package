@@ -1,0 +1,32 @@
+{
+  "name": "enfantsrichesdeprimess/second-package",
+  "description": "Reusable validation layer for MVC practice applications",
+  "type": "library",
+  "license": "MIT",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Alexey Krasov",
+      "role": "Developer"
+    }
+  ],
+  "keywords": [
+    "php",
+    "validation",
+    "mvc",
+    "forms"
+  ],
+  "homepage": "https://github.com/enfantsrichesdeprimess/Second-package",
+  "support": {
+    "source": "https://github.com/enfantsrichesdeprimess/Second-package"
+  },
+  "require": {
+    "php": "^8.0",
+    "illuminate/database": "13.x-dev"
+  },
+  "autoload": {
+    "psr-4": {
+      "Practice\\Validation\\": "src/"
+    }
+  }
+}
